@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
-#define SIZE 4
+#define SIZE 8
 
 int imprimirTablero(int[SIZE][SIZE],int);
 int imprimirCuadrado(int,int,int);
