@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
-#define SIZE 8
+#define SIZE 4
 
 int imprimirTablero(int[SIZE][SIZE],int);
 int imprimirCuadrado(int,int,int);
@@ -13,8 +13,8 @@ int main(){
     int movimientosRealizados = 0;
     
     srand(time(NULL));
-    x = rand()%8;
-    y = rand()%8;
+    x = rand()%SIZE;
+    y = rand()%SIZE;
 
     while(1){
 
@@ -81,7 +81,7 @@ int main(){
         int Espacios = calcularEspaciosOcupados(tablero);
         
         if (Espacios == (SIZE*SIZE)){
-            printf("%s","Ganaste");
+            printf("%s","Ganaste!");
             
             
         }else{
