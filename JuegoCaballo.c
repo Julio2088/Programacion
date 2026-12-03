@@ -54,7 +54,7 @@ int main(){
         
         do{
             scanf("%d",&lugarElegido);
-            if ((lugarElegido>=0)&&(lugarElegido<=longitud)){
+            if ((lugarElegido>=1)&&(lugarElegido<=longitud)){
                 printf("Moviendose al lugar %u\n",lugarElegido);
                 
                 tablero[x][y] = 2;
